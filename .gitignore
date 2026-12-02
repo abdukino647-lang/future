@@ -1,0 +1,41 @@
+# Python / venv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets and local environment
+.env
+*.pem
+*.key
+
+# Large data, captures, and logs (never commit)
+data/
+*.pcap
+*.pcap.gz
+*.pcapng
+logs/
+
+# Trained model binaries (>50 MB and checkpoints)
+models/*.pt
+models/*.pth
+models/*.ckpt
+models/*.onnx
+models/*.bin
+models/*.joblib
+models/*.pkl
+
+# Notebooks checkpoints and OS files
+.ipynb_checkpoints/
+.DS_Store
+*~
+*.swp
+
+# SQLite runtime databases
+*.db
+*.db-wal
+*.db-shm

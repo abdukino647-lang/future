@@ -1,0 +1,36 @@
+=== Hardware Report ===
+Wed Dec  2 12:46:18 PM CAT 2026
+4
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           39 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  4
+On-line CPU(s) list:                     0-3
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Core(TM) i5-5300U CPU @ 2.30GHz
+CPU family:                              6
+Model:                                   61
+Thread(s) per core:                      2
+Core(s) per socket:                      2
+Socket(s):                               1
+Stepping:                                4
+Microcode version:                       0x2f
+CPU(s) scaling MHz:                      94%
+CPU max MHz:                             2900.0000
+CPU min MHz:                             500.0000
+BogoMIPS:                                4589.38
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb pti ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm rdseed adx smap intel_pt xsaveopt dtherm ida arat pln pts md_clear flush_l1d
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       4.4Gi       1.3Gi       823Mi       3.1Gi       3.3Gi
+Swap:          7.9Gi       288Mi       7.6Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       226G  168G   48G  78% /home/jambo/FUTURE
+NAME      TYPE      SIZE   USED PRIO
+/dev/sda5 partition 7.9G 288.3M   -1
+Linux sandbox 7.0.12+kali-amd64 #1 SMP PREEMPT_DYNAMIC Kali 7.0.12-2kali1 (2026-06-18) x86_64 GNU/Linux
+Python 3.13.14
+Distributor ID:	Kali
+Description:	Kali GNU/Linux Rolling
+Release:	2026.3
+Codename:	kali-rolling
